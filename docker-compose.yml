@@ -1,0 +1,8 @@
+services:
+  exp:
+    build: .
+    volumes:
+      - ./:/app
+    environment:
+      - KAGGLE_USERNAME
+      - KAGGLE_KEY
