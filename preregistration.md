@@ -78,4 +78,6 @@ If the result is not significant, do not ship. No extensions.
 - Annualization from a 21-day window is a rough linear extrapolation
 
 ## Deviations
-(none yet)
+- 2026-11-28: The data contains no remove_from_cart events (event types are view, cart, purchase only).
+  Net cart value is defined as the sum of carted item prices in the session. All references to
+  netting removals no longer apply. Found on schema inspection, before any analysis code existed.
