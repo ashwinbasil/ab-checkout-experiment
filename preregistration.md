@@ -59,7 +59,7 @@ Computed on the original data before any injection, with the same rule in both a
 Ship if all hold:
 1. Primary test significant and positive (two-sided alpha 0.05)
 2. Lower bound of the 95% CI on annualized incremental revenue exceeds the break-even cost
-   (assumed implementation cost: [YOU DECIDE], annualized by linear extrapolation from the window,
+   (assumed implementation cost: $15,000, annualized by linear extrapolation from the window,
    stated as an assumption)
 3. No cart-value band shows a significantly negative effect after Benjamini-Hochberg correction at q = 0.05
 
