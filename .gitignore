@@ -1,0 +1,12 @@
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.duckdb
+*.duckdb.wal
+.env
+kaggle.json
