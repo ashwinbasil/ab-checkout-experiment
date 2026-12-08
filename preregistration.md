@@ -81,3 +81,13 @@ If the result is not significant, do not ship. No extensions.
 - 2026-11-28: The data contains no remove_from_cart events (event types are view, cart, purchase only).
   Net cart value is defined as the sum of carted item prices in the session. All references to
   netting removals no longer apply. Found on schema inspection, before any analysis code existed.
+- 2026-12-08: Cart logging coverage varies by date. Share of purchase sessions that also contain
+  a cart event is about 33 to 36 percent on Oct 2, Oct 8 and Nov 5, about 55 percent on Oct 16
+  and Oct 22, and about 99 percent on Nov 10, Nov 20 and Nov 25, while purchases per day stay flat.
+  Cart events appear under-logged before Nov 8 (cause unknown). Nov 14 to 17 show a broad traffic
+  surge and broken purchase logging (zero purchases on Nov 15), not driven by heavy users.
+  Changes, superseding the Population and windows, Trigger and Variance reduction sections:
+  (1) Test window is 2019-11-18 to 2019-11-28 (full cart logging, stable purchases, before Black Friday).
+  (2) Trigger rates and cart-based baselines are computed from the test window, not October.
+  (3) CUPED covariates are purchase-based only (October 1 to November 13 history).
+  Decided on data quality before any analysis code existed and before any effect was simulated.
